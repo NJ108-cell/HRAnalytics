@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/HRAnalytics) · [Issues](https://github.com/NJ108-cell/HRAnalytics/issues) · [Commits](https://github.com/NJ108-cell/HRAnalytics/commits/master) · [Releases](https://github.com/NJ108-cell/HRAnalytics/releases) · [Hosted preview](https://employee-insights-9.preview.emergentagent.com/login)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>WORKFORCE SIGNALS</strong><br>Attendance, performance, skills, behavior, and engagement brought into one analytics concept.</td><td align="center"><code>OBSERVE</code><br>↓<br><code>MEASURE</code><br>↓<br><code>SUPPORT</code></td></tr></table>
+
+<details><summary>Inspect the analytics layers</summary>
+
+[Objectives](#objectives) · [Capabilities](#core-functional-capabilities) · [Architecture](#high-level-system-architecture)
+
+</details>
+
 
 ## Overview
 
@@ -41,7 +48,7 @@ Use the hosted preview linked in the detailed documentation to explore the conce
 
 ## Link: https://employee-insights-9.preview.emergentagent.com/login
 ---
-## 🔍 Concept Overview
+##  Concept Overview
 
 The **HR Analytics System** is a **design-level concept** for an internal platform that helps organizations **understand, monitor, and predict** employee behavior and outcomes using structured HR data.
 
@@ -49,7 +56,7 @@ Instead of focusing on implementation details, this concept highlights **what** 
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 The system is envisioned to:
 
@@ -61,7 +68,7 @@ The system is envisioned to:
 
 ---
 
-## 🧩 Core Functional Capabilities
+##  Core Functional Capabilities
 
 ### 1. Employee Management
 
@@ -120,7 +127,7 @@ The system is envisioned to:
 
 ---
 
-## 🏗 Conceptual Data Model (Design Level)
+##  Conceptual Data Model (Design Level)
 
 ### Employees (Core Entity)
 
@@ -160,7 +167,7 @@ Fields include (conceptually):
 
 ---
 
-## 🧱 High-Level System Architecture
+##  High-Level System Architecture
 
 ```mermaid
 flowchart LR
@@ -192,7 +199,7 @@ flowchart LR
 
 ---
 
-## 🛠 Skill Stack
+##  Skill Stack
 
 | Area | Skills / Technologies |
 |------|------------------------|
@@ -211,7 +218,7 @@ flowchart LR
 
 ---
 
-## 🧠 Analytical Logic (Concept)
+##  Analytical Logic (Concept)
 
 At a design level, the analytical engine is expected to:
 
@@ -228,7 +235,7 @@ This block can later be implemented with an ML-driven analytics pipeline suitabl
 
 ---
 
-## 📊 Example Insights (Conceptual)
+##  Example Insights (Conceptual)
 
 The system should be capable of surfacing:
 
@@ -245,7 +252,7 @@ These insights guide HR in:
 
 ---
 
-## 🧭 User Flows (Design-Level)
+##  User Flows (Design-Level)
 
 ### HR / Admin
 
@@ -262,7 +269,7 @@ These insights guide HR in:
 
 ---
 
-## 🚀 Future Roadmap (Concept)
+##  Future Roadmap (Concept)
 
 As the design evolves into implementation, potential enhancements include:
 
@@ -275,7 +282,7 @@ As the design evolves into implementation, potential enhancements include:
 
 ---
 
-## 🧠 Design Value
+##  Design Value
 
 This HR Analytics System concept demonstrates:
 
