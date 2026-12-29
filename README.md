@@ -1,21 +1,44 @@
-<div align="center">
+# HR Analytics
 
-# 🧠 HR Analytics System – Concept & Design
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/HRAnalytics?style=flat-square)](https://github.com/NJ108-cell/HRAnalytics/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/HRAnalytics?style=flat-square&branch=master)](https://github.com/NJ108-cell/HRAnalytics/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/HRAnalytics?style=flat-square)](https://github.com/NJ108-cell/HRAnalytics)
 
-### A concept-level HR Analytics platform that uses structured data and analytical logic to assess employee attrition risk and performance levels for better workforce decision-making.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/HRAnalytics) · [Issues](https://github.com/NJ108-cell/HRAnalytics/issues) · [Commits](https://github.com/NJ108-cell/HRAnalytics/commits/master) · [Releases](https://github.com/NJ108-cell/HRAnalytics/releases) · [Hosted preview](https://employee-insights-9.preview.emergentagent.com/login)
 
-![Domain](https://img.shields.io/badge/Domain-HR%20Analytics-0f766e?style=for-the-badge)
-![Discipline](https://img.shields.io/badge/Discipline-Data--Driven%20HR-7c3aed?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Attrition%20%26%20Performance%20Insights-f97316?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Web%20Analytics-2563eb?style=for-the-badge)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-<img src="https://skillicons.dev/icons?i=python,flask,sqlite,html,css,js,git,github,vscode" alt="Tech Stack Icons" />
+HRAnalytics is a concept-level platform for organizing employee metrics and workforce insights.  
+The documented scope includes attrition risk, performance analysis, and dashboard reporting.  
+The project materials describe a design and workflow concept rather than guaranteeing a production HR system.  
 
-</div>
+## Features
 
----
+- Organize employee and workforce information.
+- Present attrition-risk and performance insights.
+- Explore dashboard and audit-oriented workflows described in the concept.
+
+## Technology stack
+
+- **Languages / implementation:** CSS, HTML, JavaScript, Python.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Review the concept documentation and hosted preview linked below; setup details depend on the implementation environment.
+
+## Usage
+
+Use the hosted preview linked in the detailed documentation to explore the concept.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
+
 ## Link: https://employee-insights-9.preview.emergentagent.com/login
 ---
 ## 🔍 Concept Overview
